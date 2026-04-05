@@ -1,0 +1,222 @@
+/* ===============================
+   🔥 GLOBAL RESET + BASE
+================================ */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    color: white;
+    text-align: center;
+}
+
+/* ===============================
+   🎯 HERO CARD (MAIN UI)
+================================ */
+.hero-card {
+    width: 500px;
+    margin: 120px auto;
+    padding: 40px;
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(0,255,255,0.3);
+    box-shadow: 0 0 50px rgba(0,255,255,0.3);
+
+    transition: 0.3s;
+}
+
+.hero-card:hover {
+    box-shadow: 0 0 70px cyan;
+    transform: scale(1.02);
+}
+
+/* Title */
+.title {
+    font-size: 34px;
+    text-shadow: 0 0 15px cyan;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+.subtitle {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 20px;
+}
+
+/* ===============================
+   ✍️ INPUT
+================================ */
+textarea {
+    width: 90%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    resize: none;
+
+    background: rgba(255,255,255,0.08);
+    color: white;
+}
+
+/* ===============================
+   🔘 BUTTONS
+================================ */
+.upload-btn,
+.analyze-btn {
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+/* Upload */
+.upload-btn {
+    background: linear-gradient(90deg, cyan, blue);
+    padding: 12px 25px;
+}
+
+.upload-btn:hover {
+    box-shadow: 0 0 20px cyan;
+    transform: scale(1.05);
+}
+
+/* Analyze */
+.analyze-btn {
+    background: linear-gradient(90deg, #00f5ff, #0066ff);
+    padding: 14px 30px;
+    font-size: 16px;
+}
+
+.analyze-btn:hover {
+    box-shadow: 0 0 25px cyan;
+    transform: scale(1.08);
+}
+
+/* ===============================
+   ✨ ANIMATION
+================================ */
+.fade-in {
+    animation: fadeSlide 0.8s ease-in-out;
+}
+
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===============================
+   📊 DASHBOARD CARDS
+================================ */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(0, 255, 255, 0.3);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 25px;
+    margin: 15px;
+    width: 220px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 0 25px cyan;
+}
+
+/* Big sections */
+.big {
+    width: 80%;
+    margin: 50px auto;
+}
+
+/* Highlight issue */
+.highlight {
+    border: 1px solid red;
+    box-shadow: 0 0 20px red;
+}
+
+/* ===============================
+   💡 RECOMMENDATIONS
+================================ */
+.full {
+    width: 90%;
+    margin: 40px auto;
+}
+
+.rec-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 20px;
+    text-align: left;
+}
+
+.rec-container div {
+    width: 45%;
+}
+
+.rec-container ul {
+    list-style: none;
+    padding: 0;
+}
+
+.rec-container li {
+    background: rgba(0,255,255,0.1);
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.rec-container li:hover {
+    box-shadow: 0 0 10px cyan;
+}
+
+/* ===============================
+   📊 CHART
+================================ */
+canvas {
+    margin-top: 20px;
+}
+
+/* ===============================
+   📱 RESPONSIVE (IMPORTANT 🔥)
+================================ */
+@media (max-width: 768px) {
+    .hero-card {
+        width: 90%;
+        padding: 25px;
+    }
+
+    .rec-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .rec-container div {
+        width: 100%;
+    }
+
+    .big {
+        width: 95%;
+    }
+}

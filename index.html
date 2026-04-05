@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>InsightAI</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark">
+
+    <!-- 🔥 HERO CARD -->
+    <div class="hero-card fade-in">
+
+        <h1 class="title">🚀 InsightAI</h1>
+        <p class="subtitle">Turn Customer Reviews into Business Insights</p>
+
+        <!-- Upload Button -->
+        <div class="upload-box">
+            <input type="file" id="fileInput" hidden>
+            <button class="upload-btn" onclick="document.getElementById('fileInput').click()">
+                📂 Upload File
+            </button>
+
+            <!-- Show file name -->
+            <p id="fileName" style="margin-top:10px; font-size:12px;"></p>
+        </div>
+
+        <p style="margin:10px 0;">OR</p>
+
+        <!-- Text Input -->
+        <textarea id="reviews" rows="6" placeholder="Paste reviews here..."></textarea>
+
+        <br><br>
+
+        <!-- Analyze Button -->
+        <button class="analyze-btn" onclick="analyze()">🚀 Analyze Reviews</button>
+
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>

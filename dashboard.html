@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insight Dashboard</title>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark">
+
+    <h1 class="title">🚀 Customer Review Intelligence Dashboard</h1>
+    <p style="opacity:0.7;">AI-powered insights from customer feedback</p>
+
+    <!-- 🔥 Overview Cards -->
+    <div class="container">
+
+        <div class="card fade-in">
+            <h3>Total Reviews</h3>
+            <p id="totalReviews"></p>
+        </div>
+    
+        <div class="card fade-in">
+            <h3>Positive %</h3>
+            <p id="positivePercent"></p>
+        </div>
+    
+        <div class="card fade-in">
+            <h3>Negative %</h3>
+            <p id="negativePercent"></p>
+        </div>
+    
+        <div class="card highlight fade-in">
+            <h3>⚠️ Top Issue</h3>
+            <p id="topIssue"></p>
+        </div>
+    
+    </div>
+
+    <!-- 📊 Chart Section -->
+    <div class="card big fade-in">
+        <h2>📊 Feature Sentiment</h2>
+        <canvas id="featureChart"></canvas>
+    </div>
+
+    <!-- 📈 Trend Section -->
+    <div class="card big fade-in">
+        <h2>📈 Trend Analysis</h2>
+        <canvas id="trendChart"></canvas>
+    </div>
+
+    <!-- 💡 Recommendations -->
+    <div class="card full fade-in">
+        <h2>💡 Recommendations</h2>
+    
+        <div class="rec-container">
+    
+            <div>
+                <h3 style="color: lightgreen;">✅ Positive</h3>
+                <ul id="positiveRec"></ul>
+            </div>
+    
+            <div>
+                <h3 style="color: red;">⚠️ Negative</h3>
+                <ul id="negativeRec"></ul>
+            </div>
+    
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script defer src="dashboard.js"></script>
+
+</body>
+</html>
